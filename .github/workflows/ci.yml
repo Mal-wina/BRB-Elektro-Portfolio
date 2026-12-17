@@ -1,0 +1,40 @@
+name: .NET CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore dependencies and audit vulnerabilities
+        run: >
+          dotnet restore BRB-Elektro-AS.sln
+          -p:NuGetAudit=true
+          -p:NuGetAuditMode=all
+          -p:NuGetAuditLevel=low
+          -warnaserror:NU1903,NU1904
+
+      - name: Build solution
+        run: dotnet build BRB-Elektro-AS.sln --configuration Release --no-restore
+
+      - name: Run automated tests
+        run: dotnet test BRB-Elektro-AS.sln --configuration Release --no-build --verbosity normal

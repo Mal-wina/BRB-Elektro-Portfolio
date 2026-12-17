@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRB Elektro - Innlogging</title>
+
+    <link rel="stylesheet" href="/static/login.css">
+    <script src="/static/login.js" defer></script>
+</head>
+<body>
+
+    <main class="login-card">
+
+       <div class="brand-icon">
+            <img src="/static/img/companyLogo.jpg"
+            alt="BRB Elektro AS"
+            class="company-logo">
+        </div>
+
+        <div class="portal-label">Administrasjonsportal</div>
+
+        <h1>Velkommen tilbake</h1>
+
+        <a href="/api/auth/login" class="google-login-btn">
+            Logg inn med Google
+        </a>
+
+        <p id="error-msg" role="alert" hidden>
+            Din konto har ikke tilgang til denne applikasjonen.
+        </p>
+
+
+        <a href="/" class="back-link">
+            &larr; Tilbake til forsiden
+        </a>
+
+    </main>
+
+</body>
+</html>

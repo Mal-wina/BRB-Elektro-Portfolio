@@ -1,0 +1,38 @@
+bin/
+obj/
+BRBElektro/bin/
+BRBElektro/obj/
+
+
+# IDE files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration and secrets
+secrets.json
+appsettings.Local.json
+appsettings.Development.json
+
+# Certificates and private keys
+*.pfx
+*.key
+*.pem
+*.p12
+
+# Logs
+*.log
+logs/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.bak
+*.dump
+*.sql.backup

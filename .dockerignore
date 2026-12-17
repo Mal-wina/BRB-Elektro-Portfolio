@@ -1,0 +1,37 @@
+# Git
+.git
+.github
+
+# Build artifacts
+**/bin
+**/obj
+
+# IDE files
+**/.vs
+**/.vscode
+**/.idea
+**/*.user
+**/*.suo
+
+# Tests
+BRBelektro.Tests
+**/TestResults
+
+# Secrets and local configuration
+**/.env
+**/.env.*
+**/secrets.json
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/*.pfx
+**/*.pem
+**/*.key
+
+# Logs and database backups
+**/*.log
+**/*.sql
+**/*.bak
+**/*.dump
+
+# Documentation
+**/*.md

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BRB Elektro AS</title>
+  <link rel="icon" href="../static/img/circle.png">
+  <link rel="stylesheet" href="../static/styles.css">
+  <link rel="stylesheet"
+      href="/lib/fontawesome/css/all.min.css">
+</head>
+
+<body class="contact-page">
+  <div id="navbar"></div>
+  <section class="contact-wrapper">
+
+    <!-- Left Column (Form) -->
+    <div class="contact-left">
+      <h2>Kontaktskjema</h2>
+
+      <form id="contactForm">
+        <input type="text"
+              id="name"
+              placeholder="Navn"
+              aria-label="Navn"
+              minlength="2"
+              maxlength="100"
+              required>
+
+        <input type="email"
+              id="email"
+              placeholder="E-postadresse"
+              aria-label="E-postadresse"
+              maxlength="254"
+              required>
+
+        <input type="tel"
+              id="phone"
+              placeholder="Telefon (8 siffer)"
+              aria-label="Telefonnummer"
+              pattern="[1-9][0-9]{7}"
+              inputmode="numeric"
+              maxlength="8"
+              title="Telefonnummeret må inneholde 8 siffer"
+              required>
+
+        <textarea id="message"
+                  placeholder="Kort beskrivelse"
+                  aria-label="Kort beskrivelse"
+                  rows="4"
+                  minlength="5"
+                  maxlength="3000"
+                  required></textarea>
+                  
+        <p class="privacy-notice">
+      Vi behandler personopplysningene dine for å besvare
+      henvendelsen din.
+      Les vår
+      <a href="/pages/personvern.html">personvernerklæring</a>.
+        </p>
+        <button type="submit">Send</button>
+    </form>
+
+    </div>
+
+    <!-- Right Column (Message) -->
+    <div class="contact-right">
+      <h2>Snakk med oss!</h2>
+      <p>
+        Vi er her for å hjelpe med alle elektriske prosjekter, 
+        installasjoner eller spørsmål du måtte ha. 
+        Send oss en melding, så svarer vi så snart som mulig.
+      </p>
+    </div>
+  </section>
+  <div id="footer"></div>
+  <script src="/static/script.js"></script>
+  <script src="/static/contact.js"></script>
+</body>
+
+</html>
